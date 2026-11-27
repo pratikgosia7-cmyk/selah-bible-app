@@ -1,0 +1,28 @@
+SELAH — INSTALL ON IPHONE HOME SCREEN
+
+This package is a Progressive Web App (PWA). It must be hosted once on an HTTPS
+website before Safari can add it to the iPhone Home Screen. After the first visit
+and offline cache setup, the app's core experience is available without internet.
+
+EASIEST FREE HOSTING: NETLIFY DROP
+1. On a computer, extract Selah_iPhone_PWA.zip.
+2. Open https://app.netlify.com/drop in a browser.
+3. Drag the extracted Selah_iPhone_PWA folder onto the page.
+4. Netlify will publish it and give you an HTTPS website address.
+   Keep that address private if you don't want to share the app publicly.
+
+INSTALL ON IPHONE
+1. Open the Netlify HTTPS address in Safari on the iPhone (not Chrome).
+2. Wait for the page to finish loading. Keep it open briefly so offline caching runs.
+3. Tap Safari's Share button (square with upward arrow).
+4. Scroll and choose "Add to Home Screen".
+5. Name it Selah and tap Add.
+6. Open Selah from the new Home Screen icon once while online. Then test Airplane
+   Mode to confirm it opens offline.
+
+NOTES
+- Do not upload this folder over an existing website unless you intend to replace it.
+- Use a new Netlify Drop site for Selah.
+- Offline availability depends on the first successful load/cache. Updates require
+  opening the hosted site online again.
+- This is an installable web app, not an App Store-native iOS application.
